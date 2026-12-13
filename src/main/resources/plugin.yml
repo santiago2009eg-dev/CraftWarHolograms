@@ -1,0 +1,16 @@
+name: CraftWarHolograms
+version: ${project.version}
+main: com.craftwar.holograms.CraftWarHolograms
+api-version: '1.20'
+author: CraftWar
+description: Hologramas gigantes con particulas, visibles desde muy lejos.
+commands:
+  cwh:
+    description: Comando principal de CraftWarHolograms
+    usage: /cwh help
+    aliases: [holo, craftwarholograms]
+    permission: craftwarholograms.admin
+permissions:
+  craftwarholograms.admin:
+    description: Permite gestionar los hologramas
+    default: op
